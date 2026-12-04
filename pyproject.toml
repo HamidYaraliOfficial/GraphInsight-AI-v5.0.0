@@ -1,0 +1,11 @@
+[project]
+name = "graphinsight-ai"
+version = "5.0.0"
+description = "Scientific chart digitisation, mathematical modelling and statistical analysis (fa/en/zh)"
+authors = [{ name = "Hamid Yarali" }]
+license = { text = "MIT" }
+requires-python = ">=3.10,<3.13"
+
+[project.urls]
+GitHub = "https://github.com/HamidYaraliOfficial"
+LinkedIn = "https://www.linkedin.com/in/hamidyaraliofficial/"
