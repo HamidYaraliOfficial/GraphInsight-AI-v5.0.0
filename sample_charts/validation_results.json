@@ -1,0 +1,236 @@
+[
+ {
+  "sample": "close_curves",
+  "series_truth": 2,
+  "series_found": 2,
+  "axis_calibration_error_px": {
+   "x": 0.514,
+   "y": 0.141
+  },
+  "series": {
+   "s1": {
+    "found": true,
+    "name_assigned": "Series 2",
+    "n_points": 81,
+    "MAE": 0.009553113013761449,
+    "RMSE": 0.011629653931386876,
+    "MAE_%range": 0.19106226027522896,
+    "coordinate_error_%": 0.18839200951699242,
+    "coverage": 0.9951032853313457
+   },
+   "s2": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 82,
+    "MAE": 0.010194200988784942,
+    "RMSE": 0.012543249045043916,
+    "MAE_%range": 0.2038840197756988,
+    "coordinate_error_%": 0.1965610241456685,
+    "coverage": 0.9951032853313457
+   }
+  }
+ },
+ {
+  "sample": "dual_axis",
+  "series_truth": 2,
+  "series_found": 2,
+  "note": "no tick ground truth (structure test only)",
+  "panels_detected": 1
+ },
+ {
+  "sample": "exponential_grid",
+  "series_truth": 1,
+  "series_found": 1,
+  "axis_calibration_error_px": {
+   "x": 0.448,
+   "y": 0.634
+  },
+  "series": {
+   "exp": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 87,
+    "MAE": 0.10021935056782981,
+    "RMSE": 0.11425265145609634,
+    "MAE_%range": 0.22270966792851069,
+    "coordinate_error_%": 0.20538231924041084,
+    "coverage": 0.9967377744004782
+   }
+  }
+ },
+ {
+  "sample": "linear_single",
+  "series_truth": 1,
+  "series_found": 1,
+  "axis_calibration_error_px": {
+   "x": 0.425,
+   "y": 0.463
+  },
+  "series": {
+   "line": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 63,
+    "MAE": 0.03790279509335624,
+    "RMSE": 0.03964634292550318,
+    "MAE_%range": 0.18951397546678123,
+    "coordinate_error_%": 0.223185421166327,
+    "coverage": 0.9957069251470216
+   }
+  }
+ },
+ {
+  "sample": "log_axis",
+  "series_truth": 1,
+  "series_found": 1,
+  "axis_calibration_error_px": {
+   "x": 0.49,
+   "y": 0.566
+  },
+  "series": {
+   "log": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 80,
+    "MAE": 0.009420899677643795,
+    "RMSE": 0.009791502266689426,
+    "MAE_%range": 0.23552249194109487,
+    "coordinate_error_%": 0.2164789456716245,
+    "coverage": 0.9961251533978595
+   }
+  }
+ },
+ {
+  "sample": "low_quality_pam",
+  "series_truth": 4,
+  "series_found": 5,
+  "axis_calibration_error_px": {
+   "x": 0.728,
+   "y": 0.597
+  },
+  "series": {
+   "PAM": {
+    "found": true,
+    "name_assigned": "Series 2",
+    "n_points": 77,
+    "MAE": 1.442898595667024,
+    "RMSE": 1.7201137626089562,
+    "MAE_%range": 0.24048309927783734,
+    "coordinate_error_%": 0.16080912115008777,
+    "coverage": 0.9371602720728829
+   },
+   "PAMCZ3%": {
+    "found": true,
+    "name_assigned": "Series 3",
+    "n_points": 87,
+    "MAE": 2.1789780639426897,
+    "RMSE": 3.0373427450785493,
+    "MAE_%range": 0.3631630106571149,
+    "coordinate_error_%": 0.17605718461495454,
+    "coverage": 0.9117788124028043
+   },
+   "PAMCZ1%": {
+    "found": true,
+    "name_assigned": "Series 4",
+    "n_points": 85,
+    "MAE": 2.7861676784100182,
+    "RMSE": 3.882217380061261,
+    "MAE_%range": 0.4643612797350031,
+    "coordinate_error_%": 0.17312157361377498,
+    "coverage": 0.5460333100016062
+   },
+   "PA": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 88,
+    "MAE": 2.2899301020160654,
+    "RMSE": 3.574384607619266,
+    "MAE_%range": 0.38165501700267757,
+    "coordinate_error_%": 0.18761207180313286,
+    "coverage": 0.9868250311339911
+   }
+  }
+ },
+ {
+  "sample": "markers_errorbars",
+  "series_truth": 1,
+  "series_found": 1,
+  "axis_calibration_error_px": {
+   "x": 0.472,
+   "y": 0.141
+  },
+  "series": {
+   "pts": {
+    "found": true,
+    "name_assigned": "Series 1",
+    "n_points": 6,
+    "MAE": 0.004988371727124334,
+    "RMSE": 0.006491609221410264,
+    "MAE_%range": 0.04988371727124334,
+    "coordinate_error_%": 0.07343699764915962,
+    "coverage": 0.714131815032221,
+    "precision": 1.0,
+    "recall": 1.0,
+    "error_bar_MAE": 0.02542989016209548
+   }
+  }
+ },
+ {
+  "sample": "multi_panel",
+  "series_truth": 2,
+  "series_found": 2,
+  "note": "no tick ground truth (structure test only)",
+  "panels_detected": 2
+ },
+ {
+  "sample": "pam_force_sample",
+  "series_truth": 4,
+  "series_found": 4,
+  "axis_calibration_error_px": {
+   "x": 0.484,
+   "y": 0.597
+  },
+  "series": {
+   "PAM": {
+    "found": true,
+    "name_assigned": "Series 3",
+    "n_points": 66,
+    "MAE": 1.0386105774847922,
+    "RMSE": 1.1645242079253095,
+    "MAE_%range": 0.17310176291413204,
+    "coordinate_error_%": 0.14315072740406057,
+    "coverage": 0.9785078637023027
+   },
+   "PAMCZ3%": {
+    "found": true,
+    "name_assigned": "PAMCZ3%",
+    "n_points": 101,
+    "MAE": 1.6237546589868253,
+    "RMSE": 2.0830233876476334,
+    "MAE_%range": 0.2706257764978042,
+    "coordinate_error_%": 0.1657721651583199,
+    "coverage": 0.9811127737049281
+   },
+   "PAMCZ1%": {
+    "found": true,
+    "name_assigned": "PAMCZ1%",
+    "n_points": 70,
+    "MAE": 1.6173145847065562,
+    "RMSE": 2.0320717080498887,
+    "MAE_%range": 0.26955243078442603,
+    "coordinate_error_%": 0.15201196005734333,
+    "coverage": 0.9959698549891931
+   },
+   "PA": {
+    "found": true,
+    "name_assigned": "PA",
+    "n_points": 48,
+    "MAE": 1.0475141111006998,
+    "RMSE": 1.18714603561654,
+    "MAE_%range": 0.17458568518344997,
+    "coordinate_error_%": 0.13343557595871744,
+    "coverage": 0.9933794193425866
+   }
+  }
+ }
+]
